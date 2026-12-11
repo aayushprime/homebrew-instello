@@ -1,6 +1,6 @@
 cask "instello" do
-  version "0.1.19"
-  sha256 "9a14dcbb1261e482ccca76b30ba3c77aead6e2373ff42f8482b5fd9e4b8bc983"
+  version "0.1.20"
+  sha256 "978341e0a2a35d396969900845b51776f4238422c2687943d0f1d340d902e0b6"
 
   url "https://download.instello.app/Instello-#{version}.dmg"
   name "Instello"
